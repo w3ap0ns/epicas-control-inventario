@@ -1,0 +1,31 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:15-alpine
+    container_name: tool-tracker-db
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: adminpassword
+      POSTGRES_DB: tooltracker
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql
+    restart: always
+
+  web:
+    build: .
+    container_name: tool-tracker-web
+    ports:
+      - "3000:3000"
+    environment:
+      DATABASE_URL: postgresql://admin:adminpassword@db:5432/tooltracker
+      JWT_SECRET: supersecretjwtkey
+    depends_on:
+      - db
+    restart: always
+
+volumes:
+  pgdata:
