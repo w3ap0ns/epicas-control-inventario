@@ -1,0 +1,122 @@
+﻿
+> tool-tracker@0.1.0 build
+> next build
+
+Ôû▓ Next.js 16.2.3 (Turbopack)
+
+node.exe : ÔÜá The 
+"middleware" file 
+convention is 
+deprecated. Please use 
+"proxy" instead. Learn 
+more: https://nextjs.or
+g/docs/messages/middlew
+are-to-proxy
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Users\rarma\AppData
+\Roaming\ ...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (ÔÜá The "midd   
+ le...leware-to-pro    
+xy:String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+  Creating an optimized production build ...
+Ô£ô Compiled successfully in 4.6s
+  Running TypeScript ...
+Failed to type check.
+
+.next/types/validator.t
+s:171:31
+Type error: Type 
+'typeof import("C:/User
+s/rarma/.gemini/antigra
+vity/scratch/tool-track
+er/src/app/api/employee
+s/[id]/route")' does 
+not satisfy the 
+constraint 'RouteHandle
+rConfig<"/api/employees
+/[id]">'.
+  Types of property 
+'GET' are incompatible.
+    Type '(req: 
+Request, { params }: { 
+params: { id: string; 
+}; }) => 
+Promise<NextResponse<{ 
+employee: any; 
+history: any[]; }> | 
+NextResponse<{ error: 
+any; }>>' is not 
+assignable to type 
+'(request: 
+NextRequest, context: 
+{ params: Promise<{ 
+id: string; }>; }) => 
+void | Response | 
+Promise<void | 
+Response>'.
+      Types of 
+parameters '__1' and 
+'context' are 
+incompatible.
+        Type '{ 
+params: Promise<{ id: 
+string; }>; }' is not 
+assignable to type '{ 
+params: { id: string; 
+}; }'.
+          Types of 
+property 'params' are 
+incompatible.
+            Property 
+'id' is missing in 
+type 'Promise<{ id: 
+string; }>' but 
+required in type '{ 
+id: string; }'.
+
+  [90m169 |[0m   
+[36mtype[0m __IsExpec
+ted<[33mSpecific[0m 
+[36mextends[0m [33mR
+outeHandlerConfig[0m<
+[32m"/api/employees/[id
+]"[0m>> = 
+[33mSpecific[0m
+  [90m170 |[0m   
+[36mconst[0m handler 
+= {} [36mas[0m 
+[36mtypeof[0m [36mim
+port[0m([32m"../../sr
+c/app/api/employees/[id
+]/route.js"[0m)
+[31m[1m>[0m 
+[90m171 |[0m   
+[36mtype[0m __Check 
+= __IsExpected<[36mtyp
+eof[0m handler>
+  [90m    |[0m       
+                       
+ [31m[1m^[0m
+  [90m172 |[0m   
+[90m// @ts-ignore[0m
+  [90m173 |[0m   
+[36mtype[0m __Unused 
+= __Check
+  [90m174 |[0m }
+Next.js build worker 
+exited with code: 1 
+and signal: null
+
